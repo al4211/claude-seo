@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "path": "skills",
+      "exclude": [
+        "seo-dataforseo",
+        "seo-image-gen",
+        "seo-posthog",
+        "seo-shopify"
+      ]
+    }
+  ]
+}
