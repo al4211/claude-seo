@@ -6,6 +6,8 @@
 > reads project-root agent instructions.
 >
 > Claude Code users: see `CLAUDE.md` instead.
+>
+> **Multi-repo scope:** These instructions apply only to `claude-seo` and SEO tasks. When this repository is attached to another project (e.g. `pto-by-site`) as a skill library, do not apply `claude-seo` repo conventions to the host project; use the exported orchestrator skill `.agents/skills/seo` (symlink to `skills/seo`), which routes to sub-skills on disk without bloating the skill listing budget.
 
 ## Cross-platform portability (v2.0.0)
 
